@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+    <title>CoinFlipper</title>
+</head>
+<body>
+    <h1>CoinFlipper</h1>
+    <button class ="btn" id="green">Green</button>
+    <button class ="btn" id="red">Red</button>
+    <button class ="btn" id="blue">Blue</button>
+    <button class ="btn" id="random">Random</button>
+
+    <script>
+        random = ["#FFB6C1","#ADD8E6","#90EE90","#FFFACD","#E6E6FA","#F5DEB3","#8B0000","#006400","#00008B","#2F4F4F"
+            ,"#4B0082","#FF69B4","#00FFFF","#FF7F50","#FFD700","#7CFC00","#1ABC9C","#3498DB","#9B59B6"
+            ,"#E74C3C","#F39C12","#2ECC71"
+        ]
+
+        const greenbtn = document.getElementById("green");
+        greenbtn.addEventListener("click",function(){
+            document.body.style.backgroundColor = "green";
+        });
+        const redbtn = document.getElementById("red");
+        redbtn.addEventListener("click",function(){
+            document.body.style.backgroundColor = "red";
+        });
+        const bluebtn = document.getElementById("blue");
+        bluebtn.addEventListener("click", function(){
+            document.body.style.backgroundColor = "blue";
+        });
+        const randbtn = document.getElementById("random");
+        randbtn.addEventListener("click", function(){
+            ranNum = Math.floor(Math.random() * random.length);
+            document.body.style.backgroundColor = random[ranNum];
+        })
+        
+    </script>
+</body>
+</html>
